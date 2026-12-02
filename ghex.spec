@@ -11,10 +11,10 @@ Summary:	GNOME Hexadecimal Editor
 
 Name:		ghex
 Version:	50.4
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Editors
-Url:		https://live.gnome.org/Ghex
+Url:		https://wiki.gnome.org/Apps/Ghex
 Source0:	https://download.gnome.org/sources/ghex/%{ulr_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	meson
